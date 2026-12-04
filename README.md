@@ -40,7 +40,7 @@ build with no service or deploy state.
 
 - `charly.yml` — the `kubernetes:` candy entity (the pinned version vars, the
   `download:`/`command:` plan steps, and the `check:` assertions).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
